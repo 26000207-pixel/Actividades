@@ -1,0 +1,3 @@
+Resumen de la unidad 3
+
+Estuvimos viendo lo que son los controladores de versiones y son los que registran los cambios realizados en archivos a lo largo del tiempo y que nos permiten recuperar versiones especificas siendo como un tipo de historial de edición sin limites y que todo queda guardado.

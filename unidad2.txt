@@ -1,0 +1,3 @@
+Resumen de la unidad 2
+
+Teniendo en cuenta que la programación se basa en el uso de tipos de datos y operadores para representar y procesar la información la cual es gestionada  mediante estructuras de control que definen la ruta del algoritmo: las condicionales permiten la toma de decisiones lógicas para ejecutar bloques de código específicos según se cumplan o no ciertas premisas, mientras que los bucles automatizan la repetición de tareas de forma eficiente, logrando que el flujo del programa sea dinámico, inteligente y capaz de resolver problemas complejos con el mínimo esfuerzo manual.

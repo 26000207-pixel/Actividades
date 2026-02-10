@@ -1,0 +1,3 @@
+Resumen de la unidad 1
+
+En esta unidad vi lo que es el sistema binario, la lógica, los algoritmos y programación temas muy importantes en el inicio de este ámbito que estamos explorando y creo que donde se me complico al principio fue en la traducción a binario pero luego de unos intentos entendí como se hacia y hacerlo mas fácil.
